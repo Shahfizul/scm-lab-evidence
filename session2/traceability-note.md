@@ -10,11 +10,11 @@
 
 | Pull request | #2 https://github.com/Shahfizul/scm-lab-evidence/pull/2 |
 
-| Reviewer / review evidence | name, review type (comment/approve), date, link |
+| Reviewer / review evidence | Shahfizul (self-review), Comment, 1 December 2026, https://github.com/Shahfizul/scm-lab-evidence/pull/2 |
 
-| Merge result | merged into main, merge commit abc1234, date |
+| Merge result | merged into main, merge commit 2a83dd2 , 2026-12-01 |
 
 | Affected files | session2/traceability-note.md |
 
-| Verification | how you checked the acceptance criteria |
+| Verification | Inspected the file through the Files changed tab, checked all required fields against the acceptance criteria in Issue #1, and confirmed that the issue was automatically closed after PR #2 was merged. |
 
