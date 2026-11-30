@@ -12,7 +12,7 @@
 
 | Reviewer / review evidence | name, review type (comment/approve), date, link |
 
-| Merge result | merged into main, merge commit abc1234, date |
+| Merge result | merged into main, merge commit 6fbd3cd, date |
 
 | Affected files | session2/traceability-note.md |
 
